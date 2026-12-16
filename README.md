@@ -14,3 +14,6 @@ O arquivo `app/cliente_google.json` **não** vem no repositório. Cadastre o seu
 
 ## Observação
 Os scripts de `instalador/` usam o caminho `C:\agente-video\Modela_Canal`; ajuste para a sua pasta.
+
+## Terceiros
+O modelo `app/modelos/face_detection_yunet_2023mar.onnx` é do OpenCV Zoo (YuNet) e segue a licença do projeto original.

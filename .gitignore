@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build_tmp/
+*.zip
+*.log
+*.bin
+*.enc
+cliente_google.json
